@@ -1,4 +1,3 @@
-
 # Quiet Mode & Doctor
 
 Applies to both [[Network Scanner|Network-Scanner]] and [[Mobile Network
